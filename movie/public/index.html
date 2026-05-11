@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎬 AI Movie Recommendation System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🎬 AI Movie Recommendation System</h1>
+    <p>Discover your perfect movie based on your mood</p>
+  </header>
+
+  <section id="mood-section">
+    <h2>How are you feeling?</h2>
+    <input type="text" id="mood-input" placeholder="e.g., happy, sad, stressed">
+    <button id="get-movies-btn">Get Movies</button>
+  </section>
+
+  <section id="movies-section">
+    <h2>Movie Suggestions</h2>
+    <div id="movies-grid"></div>
+  </section>
+
+  <section id="recommendation-section">
+    <h2>AI Recommendation</h2>
+    <button id="suggest-btn">Suggest Movie</button>
+    <div id="recommendation"></div>
+  </section>
+
+  <section id="comparison-section">
+    <h2>Movie Comparison</h2>
+    <div id="comparison"></div>
+  </section>
+
+  <div id="loading" class="hidden">
+    <div class="spinner"></div>
+    <p>Loading...</p>
+  </div>
+
+  <div id="error" class="hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
